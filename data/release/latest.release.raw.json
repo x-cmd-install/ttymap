@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 438,
       "digest": "sha256:b5475d93c7bdb155f54b55881affa8ae0396b4cc4e5662c69f41b3a48c87eb3c",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-22T07:14:01Z",
       "updated_at": "2026-12-22T07:14:02Z",
       "browser_download_url": "https://github.com/Kohei-Wada/ttymap/releases/download/v0.15.0/SHA256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4295460,
       "digest": "sha256:8719a120ca8b67bf957c74972258973852d8516dd36e0e8afe47500419c41ea8",
-      "download_count": 7,
+      "download_count": 16,
       "created_at": "2026-12-22T07:14:02Z",
       "updated_at": "2026-12-22T07:14:02Z",
       "browser_download_url": "https://github.com/Kohei-Wada/ttymap/releases/download/v0.15.0/ttymap-v0.15.0-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4570176,
       "digest": "sha256:f0086fda8ce974ab0620b65f47b163b5ca86e802dc0b4f781a18d890131388fe",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T07:14:01Z",
       "updated_at": "2026-12-22T07:14:02Z",
       "browser_download_url": "https://github.com/Kohei-Wada/ttymap/releases/download/v0.15.0/ttymap-v0.15.0-x86_64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4699440,
       "digest": "sha256:426d325be7ec91af4f76633e01967b6ef839849cd24fc656a7aae72aa2daada7",
-      "download_count": 18,
+      "download_count": 30,
       "created_at": "2026-12-22T07:14:01Z",
       "updated_at": "2026-12-22T07:14:03Z",
       "browser_download_url": "https://github.com/Kohei-Wada/ttymap/releases/download/v0.15.0/ttymap-v0.15.0-x86_64-unknown-linux-gnu.tar.gz"
