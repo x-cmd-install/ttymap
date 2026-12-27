@@ -14,14 +14,14 @@ x install ttymap
 
 ## Code insight
 
-Total: **102,532** lines of code across **348** files in the top 5 languages.
+Total: **104,236** lines of code across **352** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 88,190 | 2,189 | 7,227 | 248 |
-| Lua | 12,161 | 2,217 | 1,148 | 76 |
+| Rust | 89,712 | 2,210 | 7,317 | 250 |
+| Lua | 12,341 | 2,238 | 1,175 | 78 |
 | Python | 1,125 | 35 | 149 | 6 |
-| Toml | 303 | 33 | 32 | 12 |
+| Toml | 304 | 33 | 34 | 12 |
 | Sh | 237 | 61 | 24 | 6 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **102,532** lines of code across **348** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.17.0` (2026-12-25)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 183 · **Forks**: 11 · **Open issues**: 395 · **Contributors**: 4
+- **Stars**: 187 · **Forks**: 11 · **Open issues**: 397 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 629 · **Open PRs**: 0 · **Closed issues**: 380 · **Open issues**: 15 · **Commits**: 1052
+- **Releases**: 21 · **Merged PRs**: 639 · **Open PRs**: 0 · **Closed issues**: 381 · **Open issues**: 16 · **Commits**: 1062
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 17 | 453 | 0 | 133 | 15 | 467 |
-| last60d | 2026-10-27 | 17 | 453 | 0 | 148 | 15 | 467 |
-| 90d | 2026-09-27 | 17 | 453 | 0 | 153 | 15 | 468 |
-| last180d | 2026-06-29 | 19 | 463 | 0 | 158 | 15 | 481 |
-| 360d | 2025-12-31 | 21 | 629 | 0 | 380 | 15 | 1051 |
-| last720d | 2025-01-05 | 21 | 629 | 0 | 380 | 15 | 1052 |
+| 30d | 2026-11-27 | 17 | 463 | 0 | 134 | 16 | 445 |
+| last60d | 2026-10-28 | 17 | 463 | 0 | 149 | 16 | 477 |
+| 90d | 2026-09-28 | 17 | 463 | 0 | 154 | 16 | 478 |
+| last180d | 2026-06-30 | 19 | 473 | 0 | 159 | 16 | 491 |
+| 360d | 2026-01-01 | 21 | 639 | 0 | 381 | 16 | 1061 |
+| last720d | 2025-01-06 | 21 | 639 | 0 | 381 | 16 | 1062 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ttymap lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:32Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:48:33Z._
