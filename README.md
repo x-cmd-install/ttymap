@@ -14,15 +14,15 @@ x install ttymap
 
 ## Code insight
 
-Total: **104,947** lines of code across **354** files in the top 5 languages.
+Total: **105,566** lines of code across **347** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 90,209 | 2,215 | 7,360 | 251 |
-| Lua | 12,555 | 2,252 | 1,193 | 79 |
+| Rust | 91,242 | 2,238 | 7,441 | 253 |
+| Lua | 12,148 | 2,116 | 1,126 | 70 |
 | Python | 1,125 | 35 | 149 | 6 |
-| Toml | 304 | 33 | 34 | 12 |
-| Sh | 237 | 61 | 24 | 6 |
+| Toml | 305 | 33 | 34 | 12 |
+| Sh | 232 | 59 | 23 | 6 |
 
 ## Source
 
@@ -32,38 +32,38 @@ Total: **104,947** lines of code across **354** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.18.1` (2026-12-28)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.21.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 190 · **Forks**: 12 · **Open issues**: 410 · **Contributors**: 4
+- **Stars**: 191 · **Forks**: 12 · **Open issues**: 414 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 668 · **Open PRs**: 0 · **Closed issues**: 392 · **Open issues**: 18 · **Commits**: 1093
+- **Releases**: 26 · **Merged PRs**: 698 · **Open PRs**: 0 · **Closed issues**: 397 · **Open issues**: 17 · **Commits**: 1126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 19 | 464 | 0 | 131 | 18 | 476 |
-| last60d | 2026-10-29 | 19 | 492 | 0 | 160 | 18 | 508 |
-| 90d | 2026-09-29 | 19 | 492 | 0 | 165 | 18 | 509 |
-| last180d | 2026-07-01 | 21 | 502 | 0 | 170 | 18 | 522 |
-| 360d | 2026-01-02 | 23 | 668 | 0 | 392 | 18 | 1092 |
-| last720d | 2025-01-07 | 23 | 668 | 0 | 392 | 18 | 1093 |
+| 30d | 2026-11-29 | 20 | 490 | 0 | 135 | 17 | 509 |
+| last60d | 2026-10-30 | 22 | 522 | 0 | 165 | 17 | 541 |
+| 90d | 2026-09-30 | 22 | 522 | 0 | 170 | 17 | 542 |
+| last180d | 2026-07-02 | 24 | 532 | 0 | 175 | 17 | 555 |
+| 360d | 2026-01-03 | 26 | 698 | 0 | 397 | 17 | 1125 |
+| last720d | 2025-01-08 | 26 | 698 | 0 | 397 | 17 | 1126 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [SHA256SUMS](https://github.com/Kohei-Wada/ttymap/releases/download/v0.18.1/SHA256SUMS) | 438 B | `other` |
-| [ttymap-v0.18.1-aarch64-apple-darwin.tar.gz](https://github.com/Kohei-Wada/ttymap/releases/download/v0.18.1/ttymap-v0.18.1-aarch64-apple-darwin.tar.gz) | 4.6 MiB | `native/darwin/arm64` |
-| [ttymap-v0.18.1-x86_64-apple-darwin.tar.gz](https://github.com/Kohei-Wada/ttymap/releases/download/v0.18.1/ttymap-v0.18.1-x86_64-apple-darwin.tar.gz) | 4.8 MiB | `native/darwin/x64` |
-| [ttymap-v0.18.1-x86_64-pc-windows-msvc.zip](https://github.com/Kohei-Wada/ttymap/releases/download/v0.18.1/ttymap-v0.18.1-x86_64-pc-windows-msvc.zip) | 4.9 MiB | `native/win/x64` |
-| [ttymap-v0.18.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Kohei-Wada/ttymap/releases/download/v0.18.1/ttymap-v0.18.1-x86_64-unknown-linux-gnu.tar.gz) | 5.0 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/Kohei-Wada/ttymap/releases/download/v0.21.0/SHA256SUMS) | 438 B | `other` |
+| [ttymap-v0.21.0-aarch64-apple-darwin.tar.gz](https://github.com/Kohei-Wada/ttymap/releases/download/v0.21.0/ttymap-v0.21.0-aarch64-apple-darwin.tar.gz) | 4.7 MiB | `native/darwin/arm64` |
+| [ttymap-v0.21.0-x86_64-apple-darwin.tar.gz](https://github.com/Kohei-Wada/ttymap/releases/download/v0.21.0/ttymap-v0.21.0-x86_64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/x64` |
+| [ttymap-v0.21.0-x86_64-pc-windows-msvc.zip](https://github.com/Kohei-Wada/ttymap/releases/download/v0.21.0/ttymap-v0.21.0-x86_64-pc-windows-msvc.zip) | 5.0 MiB | `native/win/x64` |
+| [ttymap-v0.21.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Kohei-Wada/ttymap/releases/download/v0.21.0/ttymap-v0.21.0-x86_64-unknown-linux-gnu.tar.gz) | 5.1 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for ttymap lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:51:55Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:34Z._
