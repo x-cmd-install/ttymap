@@ -48,12 +48,12 @@ Total: **107,154** lines of code across **350** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 21 | 496 | 0 | 138 | 16 | 516 |
-| last60d | 2026-10-31 | 23 | 528 | 0 | 168 | 16 | 548 |
-| 90d | 2026-10-01 | 23 | 528 | 0 | 173 | 16 | 549 |
-| last180d | 2026-07-03 | 25 | 538 | 0 | 178 | 16 | 562 |
-| 360d | 2026-01-04 | 27 | 704 | 0 | 400 | 16 | 1132 |
-| last720d | 2025-01-09 | 27 | 704 | 0 | 400 | 16 | 1133 |
+| 30d | 2026-12-01 | 21 | 496 | 0 | 137 | 16 | 516 |
+| last60d | 2026-11-01 | 23 | 528 | 0 | 168 | 16 | 548 |
+| 90d | 2026-10-02 | 23 | 528 | 0 | 173 | 16 | 549 |
+| last180d | 2026-07-04 | 25 | 538 | 0 | 178 | 16 | 562 |
+| 360d | 2026-01-05 | 27 | 704 | 0 | 400 | 16 | 1132 |
+| last720d | 2025-01-10 | 27 | 704 | 0 | 400 | 16 | 1133 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ttymap lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:29:41Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:39:29Z._
